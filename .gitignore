@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+*.db
+assets/generated/*
+!assets/generated/.gitkeep
+logs/*.log
+.venv/
+venv/
